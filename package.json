@@ -1,0 +1,14 @@
+{
+  "name": "chatwoot-webhook",
+  "version": "1.0.0",
+  "description": "Webhook para enviar transcrição do Chatwoot para WhatsApp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2"
+  }
+}
